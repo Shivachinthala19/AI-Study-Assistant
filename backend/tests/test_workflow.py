@@ -1,10 +1,17 @@
+import os
 import sys
+import tempfile
 from pathlib import Path
 import pymupdf
 from fastapi.testclient import TestClient
 
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND_DIR))
+
+_TEST_TMP = Path(tempfile.mkdtemp(prefix="study_doctor_test_"))
+os.environ["DATABASE_URL"] = f"sqlite:///{(_TEST_TMP / 'test.db').as_posix()}"
+os.environ["CHROMA_PERSIST_DIR"] = str(_TEST_TMP / "chroma")
+os.environ["UPLOAD_DIR"] = str(_TEST_TMP / "uploads")
 
 from main import app
 

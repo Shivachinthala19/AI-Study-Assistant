@@ -40,8 +40,14 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+configured_origins = [
+    origin.strip().rstrip("/")
+    for origin in settings.FRONTEND_ORIGIN.split(",")
+    if origin.strip()
+]
+
 origins = [
-    settings.FRONTEND_ORIGIN,
+    *configured_origins,
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
@@ -49,6 +55,7 @@ origins = [
 app.add_middleware(
     CORSMiddleware,
     allow_origins=list(dict.fromkeys(origins)),
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

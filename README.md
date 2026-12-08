@@ -72,3 +72,30 @@ Run the full-stack API workflow test (demo login, student isolation, PDF/TXT upl
 cd backend
 python -m pytest -v
 ```
+
+---
+
+## Deploying to Render (Backend) & Vercel (Frontend)
+
+### 1. Deploy Backend on Render
+This repository includes a [render.yaml](file:///c:/Users/shiva/OneDrive/Desktop/AI-Diagnostic/render.yaml) Blueprint.
+1. Push this repository to GitHub.
+2. In **Render Dashboard**, choose **New + → Blueprint** (or **Web Service** with Root Directory `backend`) and connect your repo.
+3. Verify the settings:
+   - **Root Directory:** `backend`
+   - **Build Command:** `pip install -r requirements.txt`
+   - **Start Command:** `uvicorn main:app --host 0.0.0.0 --port $PORT`
+   - **Health Check Path:** `/api/health`
+4. Set optional environment variables (`GEMINI_API_KEY` or `OPENAI_API_KEY`) and after deploying your Vercel frontend, set `FRONTEND_ORIGIN` to your Vercel URL (e.g., `https://study-doctor.vercel.app`).
+5. Copy your live Render URL (e.g., `https://study-doctor-backend.onrender.com`).
+
+> **Note:** On Render's free tier, local disk (`study_doctor.db`, `chroma_db/`, `uploads/`) resets on redeploy/sleep, and `seed_demo.py` automatically re-seeds `student@demo.com` / `demo123` on every boot. Attach a Render Persistent Disk if you want permanent storage across redeploys.
+
+### 2. Deploy Frontend on Vercel
+This repository includes [frontend/vercel.json](file:///c:/Users/shiva/OneDrive/Desktop/AI-Diagnostic/frontend/vercel.json) with SPA route rewrites.
+1. In **Vercel Dashboard**, click **Add New → Project** and import your GitHub repo.
+2. Set **Root Directory** to `frontend` (Framework Preset: **Vite**).
+3. Add the Environment Variable:
+   - `VITE_API_URL` = `https://your-render-service.onrender.com`
+4. Click **Deploy**.
+
