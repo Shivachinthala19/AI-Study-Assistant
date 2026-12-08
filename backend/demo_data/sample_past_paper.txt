@@ -1,0 +1,17 @@
+--- Page 1 ---
+MIDTERM & FINAL PAST EXAMINATION QUESTIONS
+
+Q1. Solve the quadratic equation 2x^2 - 5x + 2 = 0 using the quadratic formula and verify using the sum and product of roots. [8 marks]
+Q2. Determine the value of k for which the quadratic equation x^2 + kx + 9 = 0 has exactly one repeated real root using the discriminant D = b^2 - 4ac. [6 marks]
+Q3. A projectile height equation is modeled by -5t^2 + 20t + 15 = 0. Use the discriminant and quadratic formula to determine when it hits the ground. [10 marks]
+Q4. Differentiate y = (3x^2 + 1)^4 using the chain rule and find its stationary point. [8 marks]
+Q5. Apply the product rule and power rule to find the derivative of f(x) = x^3 * (2x - 5). [6 marks]
+Q6. Find all local maxima and minima of g(x) = x^3 - 6x^2 + 9x + 2 using f'(x) = 0 and the second derivative test. [10 marks]
+
+--- Page 2 ---
+Q7. Given a 2x2 matrix A = [[4, 2], [6, 3]], compute det(A) and state whether A is singular or invertible. [6 marks]
+Q8. Find the slope and y-intercept of the linear equation 3x - 2y + 8 = 0 and determine if it is parallel to y = 1.5x - 4. [5 marks]
+Q9. Explain why an in-order traversal of a Binary Search Tree yields sorted keys, and state the worst-case search complexity when inserting sorted keys into an unbalanced BST. [8 marks]
+Q10. Trace Breadth-First Search (BFS) using a FIFO queue from vertex A and explain why BFS finds the shortest path in an unweighted graph in O(V + E) time. [8 marks]
+Q11. Compare Breadth-First Search (BFS) and Depth-First Search (DFS) in terms of data structures used (queue vs stack) and shortest-path guarantees. [8 marks]
+Q12. State the three continuity conditions for a function f(x) at x = c and identify what causes a removable discontinuity. [6 marks]

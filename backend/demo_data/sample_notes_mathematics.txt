@@ -1,0 +1,41 @@
+--- Page 1 ---
+1.1 Linear Equations
+A linear equation in one variable has the standard form ax + b = 0, where a != 0.
+A linear equation represents a straight line when plotted in two variables as y = mx + c, where m is the slope and c is the y-intercept.
+Slope formula: The slope m between two points (x1, y1) and (x2, y2) is defined as (y2 - y1) / (x2 - x1).
+System of linear equations: Two linear equations can be solved simultaneously using substitution, elimination, or Gaussian row reduction.
+If two lines have the same slope m1 = m2 and different intercepts, the system is inconsistent and has no solution.
+
+--- Page 2 ---
+1.2 Quadratic Equations
+Standard form: A quadratic equation is defined as ax^2 + bx + c = 0, where a, b, and c are real coefficients and a != 0.
+Quadratic formula: The roots of ax^2 + bx + c = 0 are given by x = (-b +/- sqrt(b^2 - 4ac)) / (2a).
+The discriminant is defined as D = b^2 - 4ac, which determines the nature of the roots without solving the full equation.
+Discriminant rules:
+If D > 0, the quadratic equation has two distinct real roots.
+If D = 0, the quadratic equation has exactly one repeated real root at x = -b / (2a).
+If D < 0, the quadratic equation has two complex conjugate roots and no real roots.
+Factoring method: When the quadratic factors cleanly into (px + q)(rx + s) = 0, setting each factor to zero yields the roots directly.
+Sum and product of roots: For ax^2 + bx + c = 0, the sum of roots is -b/a and the product of roots is c/a.
+
+--- Page 3 ---
+1.3 Matrices and Determinants
+A matrix is a rectangular array of numbers arranged in m rows and n columns.
+For a 2x2 matrix A = [[a, b], [c, d]], the determinant is defined as det(A) = ad - bc.
+Invertibility rule: A square matrix A is invertible if and only if det(A) != 0.
+If det(A) = 0, the matrix is called a singular matrix and does not have an inverse.
+Matrix multiplication is not commutative in general, meaning AB != BA for most matrices.
+
+--- Page 4 ---
+2.1 Limits and Continuity
+The limit of f(x) as x approaches c exists if and only if the left-hand limit equals the right-hand limit.
+Continuity condition: A function f(x) is continuous at x = c if f(c) is defined, lim(x->c) f(x) exists, and lim(x->c) f(x) = f(c).
+Removable discontinuity occurs when the limit exists at x = c but differs from f(c) or f(c) is undefined.
+
+--- Page 5 ---
+2.2 Differentiation Rules
+The derivative f'(x) represents the instantaneous rate of change or the slope of the tangent line at x.
+Power rule: The derivative of x^n is given by n * x^(n - 1) for any real constant n.
+Product rule: The derivative of u(x) * v(x) is u'(x)*v(x) + u(x)*v'(x).
+Chain rule: For a composite function f(g(x)), the derivative is f'(g(x)) * g'(x).
+Stationary points occur where f'(x) = 0; the second derivative test classifies local minima (f''(x) > 0) and local maxima (f''(x) < 0).

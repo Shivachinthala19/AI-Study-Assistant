@@ -1,0 +1,16 @@
+--- Page 1 ---
+3.1 Binary Search Trees
+A Binary Search Tree (BST) is a node-based binary tree data structure that maintains an ordering invariant.
+BST invariant: For every node N, all keys in the left subtree are strictly less than N's key, and all keys in the right subtree are strictly greater than N's key.
+In-order traversal of a Binary Search Tree visits left subtree, root, then right subtree, and always produces keys in sorted ascending order.
+Average-case time complexity for search, insertion, and deletion in a balanced BST is O(log n).
+Worst-case time complexity degrades to O(n) when the tree becomes skewed, such as inserting already-sorted keys without balancing.
+
+--- Page 2 ---
+3.2 Graph Traversal
+Graph traversal systematically visits every reachable vertex and edge in a graph G = (V, E).
+Breadth-First Search (BFS) explores vertices level by level using a FIFO queue data structure.
+BFS guarantees finding the shortest path in terms of edge count in an unweighted graph.
+Depth-First Search (DFS) explores as far down a branch as possible before backtracking, using a stack or recursion.
+Both BFS and DFS run in O(V + E) time complexity when the graph is represented with an adjacency list.
+Topological sorting of a Directed Acyclic Graph (DAG) can be computed using DFS finishing times or Kahn's BFS algorithm.

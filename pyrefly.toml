@@ -1,0 +1,11 @@
+project-includes = ["backend"]
+project-excludes = ["**/.[!/.]*", "**/*venv/**", "**/chroma_db/**", "**/uploads/**"]
+search-path = ["backend"]
+
+python-interpreter-path = "C:\\Python313\\python.exe"
+python-version = "3.13"
+python-platform = "windows"
+site-package-path = [
+  "C:\\Users\\shiva\\AppData\\Roaming\\Python\\Python313\\site-packages",
+  "C:\\Python313\\Lib\\site-packages"
+]
